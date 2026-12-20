@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  font-family: 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+  padding-top: 80px;
+}
+
+.buttons {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.buttons button {
+  margin: 16px;
+}
+
+.message {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 18px;
+  text-align: center;
+}
