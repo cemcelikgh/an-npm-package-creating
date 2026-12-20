@@ -44,17 +44,17 @@ const App = () => {
         onClick={clickButton}
       />
       <Button
-        type='red'
+        variant='red'
         text='Red'
         onClick={clickButton}
       />
       <Button
-        type='green'
+        variant='green'
         text='Green'
         onClick={clickButton}
       />
       <Button
-        type='blue'
+        variant='blue'
         text='Blue'
         onClick={clickButton}
       />

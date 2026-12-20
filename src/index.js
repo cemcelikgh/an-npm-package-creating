@@ -1,10 +1,10 @@
 import React from 'react';
 import styles from './styles.module.css';
 
-const Button = ({ type, text, ...rest }) => {
+const Button = ({ variant, text, ...rest }) => {
   return (
     <button
-      className={`${styles.btn}${type !== undefined ? ` ${styles[type]}` : ''}`}
+      className={`${styles.btn}${variant !== undefined ? ` ${styles[variant]}` : ''}`}
       {...rest}
     >
       {text}

@@ -18,7 +18,7 @@ import 'red-green-blue-buttons/dist/index.css';
 
 class Example extends Component {
   render() {
-    return <Button type='green' text='ON' />
+    return <Button variant='green' text='ON' />
   }
 }
 ```
