@@ -1,17 +1,15 @@
 import React from 'react';
 import styles from './styles.module.css';
 
-export const Button = (props) => {
-  return <button
-    className={
-      styles.btn
-      + " " +
-      styles[props.type]
-    }
-    {...props}
-  >
-    {props.text}
-  </button>
+const Button = ({ type, text, ...rest }) => {
+  return (
+    <button
+      className={`${styles.btn}${type !== undefined ? ` ${styles[type]}` : ''}`}
+      {...rest}
+    >
+      {text}
+    </button>
+  );
 }
 
 export default Button;

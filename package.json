@@ -1,10 +1,10 @@
 {
   "name": "red-green-blue-buttons",
-  "version": "1.0.2",
-  "description": "React RGB Buttons package",
+  "version": "1.1.0",
+  "description": "React red-green-blue-buttons package",
   "author": "cemcelikgh",
   "license": "MIT",
-  "repository": "cemcelikgh/a-npm-package-creating",
+  "repository": "cemcelikgh/an-npm-package-creating",
   "main": "dist/index.js",
   "module": "dist/index.modern.js",
   "source": "src/index.js",
